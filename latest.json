@@ -1,14 +1,14 @@
 {
   "appId": "com.mesai.app",
-  "versionName": "1.0.13",
-  "versionCode": 10013,
+  "versionName": "1.0.14",
+  "versionCode": 10014,
   "minSupportedVersionCode": 10000,
   "mandatory": false,
-  "publishedAt": "2026-12-02T08:54:55Z",
-  "apkUrl": "https://github.com/ipflixxx/mesai_releases/releases/download/v1.0.13/mesai-v1.0.13-direct-release.apk",
-  "sha256": "0a66a7e2a75fb2418265fb7ee71d93f159fdbf1cbb83d540c816a26b653d2f60",
-  "sizeBytes": 7770938,
+  "publishedAt": "2026-12-02T15:11:21Z",
+  "apkUrl": "https://github.com/ipflixxx/mesai_releases/releases/download/v1.0.14/mesai-v1.0.14-direct-release.apk",
+  "sha256": "3b0375dde53035e30905f0a3a6c3e648d280e9d861af712cf3f62c49b272e026",
+  "sizeBytes": 7677371,
   "releaseNotes": [
-    "İşyerini konum üzerinden bulma özelliği eklendi. • Otomatik vardiya sistemi geliştirildi. • İşe gidilmeyen günler için otomatik izin sistemi eklendi. • Hesaplamalar bölümünün arayüzü yenilendi. • Ayarlar bölümünün arayüzü yenilendi. • Mesai ücretlendirme ayarları güncellendi. • Ülkelere göre vergi kesintileri ve maaş sistemleri eklendi. • Maaş ve mesai hesaplamaları ülke sistemlerine göre düzenlendi."
+    "Performans iyileştirmeleri ve hata düzeltmeleri."
   ]
 }
