@@ -1,14 +1,14 @@
 {
   "appId": "com.mesai.app",
-  "versionName": "1.0.15",
-  "versionCode": 10015,
+  "versionName": "1.0.16",
+  "versionCode": 10016,
   "minSupportedVersionCode": 10000,
   "mandatory": false,
-  "publishedAt": "2026-12-13T18:50:03Z",
-  "apkUrl": "https://github.com/ipflixxx/mesai_releases/releases/download/v1.0.15/mesai-v1.0.15-direct-release.apk",
-  "sha256": "7f1a7a92f0d1c49e9c83120e7ec9b487dfdc6d7b248386e7b9c54c6c28593887",
-  "sizeBytes": 7677371,
+  "publishedAt": "2026-12-13T22:27:03Z",
+  "apkUrl": "https://github.com/ipflixxx/mesai_releases/releases/download/v1.0.16/mesai-v1.0.16-direct-release.apk",
+  "sha256": "70a88dfacc50be463cc70cda4356605892547a819b51a47b5f435b9bb9c7bbc8",
+  "sizeBytes": 7684763,
   "releaseNotes": [
-    "Performans iyileştirmeleri ve hata düzeltmeleri."
+    "Reklam entegrasyonu"
   ]
 }
